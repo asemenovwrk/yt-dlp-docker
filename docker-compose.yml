@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  youtube-downloader:
+    build: .
+    container_name: youtube-downloader
+    ports:
+      - "5001:5000"
+    volumes:
+      - ./output:/app/output
+    restart: unless-stopped
